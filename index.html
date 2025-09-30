@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Import Google Icon Font-->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!--FontAwesome icons-->
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+    <!-- Compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    
+    <title>Deep Space</title>
+
+    <!--Style-->
+    <style> 
+       header{
+        background: url(img/1.jpg); 
+         background-position: center;
+         background-size: cover;
+        min-height: 1000px;
+        
+ }
+ .section{
+  padding-bottom: 4vw;
+  padding-top: 4vw;
+  
+ }
+ .tabs .indicator{
+  background-color: rgb(247, 186, 94);
+ }
+ .tabs .tab a:hover, .tabs .tab a:focus.active {
+    background-color: transparent;
+ }
+ @media screen and (max-width:650px) {
+    header{
+        min-height: 500px;
+    }
+ }
+</style>
+    
+</head>
+  
+<body style="background: linear-gradient(to right, #333030, #1a1a1a); color: white;">
+ 
+
+  <header>
+        <nav class="nav-wrapper transparent">
+        <div class="container">
+            <a href="#" class="brand-logo">Zanye</a>
+            <a href="#" class="sidenav-trigger" data-target="mobile"><i class="material-icons">menu</i></a>
+
+            <ul class="right hide-on-med-and-down">
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">COLLECTIONS</a></li>
+                <li><a href="#">SHOPS</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+
+            <ul class="sidenav grey darken-4 center" id="mobile">
+                <h3 class="white-text center">Zanye</h3>
+                <li><a href="#" class="waves-effect waves-light white-text">HOME</a></li>
+                <li><a href="#" class="waves-effect waves-light white-text">COLLECTIONS</a></li>
+                <li><a href="#" class="waves-effect waves-light white-text">SHOPS</a></li>
+                <li><a href="#" class="waves-effect waves-light white-text">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+    </header>
+
+  <!--img with description-->
+  <section class="container section">
+    <div class="row">
+      <div class="col s12 m6">
+        <img src="img/m.jpg" class="responsive-img materialboxed">
+      </div>
+      <div class="col s12 m6">
+        <h2 class="white-text">MODERN</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus vero aspernatur laboriosam nulla provident! Dolore modi suscipit saepe,
+           quos fugit architecto veritatis ratione nisi maiores molestias at fuga eaque optio.</p>
+      </div>
+    </div>
+     <div class="row">
+      <div class="col s12 m6 push-m7">
+        <img src="img/3.jpg" class="responsive-img materialboxed">
+      </div>
+      <div class="col s12 m6 pull-m5">
+        <h2 class="white-text">GLASS</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus vero aspernatur laboriosam nulla provident! Dolore modi suscipit saepe,
+           quos fugit architecto veritatis ratione nisi maiores molestias at fuga eaque optio.</p>
+      </div>
+    </div>
+     <div class="row">
+      <div class="col s12 m6">
+        <img src="img/4.jpg" class="responsive-img materialboxed">
+      </div>
+      <div class="col s12 m6">
+        <h2 class="white-text">COTTAGE</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus vero aspernatur laboriosam nulla provident! Dolore modi suscipit saepe,
+           quos fugit architecto veritatis ratione nisi maiores molestias at fuga eaque optio.</p>
+      </div>
+    </div>
+
+  </section>
+    
+  <!--parallax 1st-->
+  <div class="parallax-container">
+    <div class="parallax">
+      <img src="img/p1.jpg" class="responsive-img">
+    </div>
+  </div>
+
+  <!--tabs-->
+  <section class="container section">
+    <div class="row">
+      <div class="col s12 m5">
+        <h4 class="white-text">New Trend Info..</h4>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsam tempore eaque nostrum qui ea quas! Ut, voluptatum cumque. Voluptatem quas perspiciatis 
+          aut eaque ullam enim nam vero numquam nihil molestias?</p>
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat consequuntur, sint, labore veniam officiis enim perferendis architecto quidem alias temporibus ipsam placeat quas debitis qui dicta nulla. 
+            Quae, officiis eaque.</p>
+      </div>
+
+      <div class="col s12 m6 push-m1">
+        <ul class="tabs" style="background-color: #333030;">
+          <li class="tab col s6">
+          <a href="#dg" class="white-text">Design Details</a>
+          </li>
+          <li class="tab col s6">
+          <a href="#fs" class="white-text">Fashion Details</a>
+          </li>
+        </ul>
+        <div class="col s12" id="dg">
+          <p class="flow-text white-text">NEW DESIGN</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde molestiae, repellat ducimus esse error tenetur quasi quibusdam dolorem blanditiis
+             praesentium provident fugiat, quas rem eos. Tempore sunt soluta similique eum?</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia explicabo, deleniti impedit repudiandae rem porro, optio facilis 
+              ex minus autem iure vero doloribus tempora error quis perferendis dignissimos odit quae.</p>
+        </div>
+        <div class="col s12" id="fs">
+          <p class="flow-text white-text">NEW FASHION</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde molestiae, repellat ducimus esse error tenetur quasi quibusdam dolorem blanditiis
+             praesentium provident fugiat, quas rem eos. Tempore sunt soluta similique eum?</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia explicabo, deleniti impedit repudiandae rem porro, optio facilis 
+              ex minus autem iure vero doloribus tempora error quis perferendis dignissimos odit quae.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--parallax 2nd-->
+   <div class="parallax-container">
+    <div class="parallax">
+      <img src="img/p2.jpg" class="responsive-img">
+    </div>
+  </div>
+
+  <!--contact-->
+<section class="container section">
+  <div class="row">
+    <div class="col s12 m5">
+      <h3 class="white-text">GET IN TOUCH</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde molestiae, repellat ducimus esse error tenetur quasi quibusdam dolorem blanditiis
+             praesentium provident fugiat, quas rem eos. </p>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.  optio facilis 
+              ex minus autem iure vero doloribus tempora error quis perferendis dignissimos odit quae.</p>
+    </div>
+    <div class="col s12 m5 push-m1">
+      <form action="">
+      <div class="input-field" >
+        <i class="material-icons prefix">email</i>
+        <input type="email" id="email" class="white-text">
+        <label for="email"  class="white-text">Email Here</label>
+      </div>
+      <div class="input-field" >
+        <i class="material-icons prefix" >message</i>
+        <textarea name="" id="message" class="materialize-textarea" style="color: aliceblue;"></textarea>
+        <label for="message"  class="white-text">Message Here</label>
+      </div>
+      <div class="input-field">
+        <i class="material-icons prefix">today</i>
+        <input type="text" id="date" class="datepicker" style="color: white;">
+        <label for="date" class="white-text">Choose your date</label>
+      </div>
+      <div class="input-field">
+        <p>Skill Required</p>
+        <p>
+          <label>
+            <input type="checkbox">
+            <span>Designing</span>
+          </label>
+        </p>
+        <p>
+          <label>
+            <input type="checkbox">
+            <span>Modeling</span>
+          </label>
+        </p>
+        <div class="input-field center">
+          <button class="btn black white-text">SUBMIT</button>
+        </div>
+      </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+  <!--page footer-->
+<footer class="page-footer grey darken-4">
+  <div class="container">
+    <div class="row">
+      <div class="col s12 m7">
+        <h5>ABOUT</h5>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga molestiae eos recusandae excepturi inventore voluptates delectus accusamus deserunt, incidunt 
+          ratione iure soluta sint vero laborum, minus commodi reiciendis sed dolor.</p>
+      </div>
+      <div class="col s12 m4 push-m4">
+        <h5> CONNECT US</h5>
+        <ul>
+          <li><a href="#" class="white-text">FACEBOOK</a></li>
+          <li><a href="#" class="white-text">TWITTER</a></li>
+          <li><a href="#" class="white-text">INSTAGRAM</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container center white-text"><h6>&copy;ZAYNE</h6></div>
+  </div>
+</footer>
+
+
+<!--Compiled and minified Jquery-->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<!-- Compiled and minified JavaScript -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    
+    <script>
+      $(document).ready(function(){
+        $('.sidenav').sidenav();
+        $('.materialboxed').materialbox();
+        $('.parallax').parallax();
+        $('.tabs').tabs();
+        $('.datepicker').datepicker();
+       })
+    </script>
+
+</body>
+</html>
